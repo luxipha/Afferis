@@ -1,8 +1,9 @@
-# ExoVision
+# AfFeris
+
 
 ### Vision beyond the biological eye.
 
-ExoVision is an independent, open-source research initiative exploring the possibility of enabling artificial visual perception through external sensing devices, artificial intelligence and neural interfaces.
+Afferis is an independent, open-source research initiative exploring the possibility of enabling artificial visual perception through external sensing devices, artificial intelligence and neural interfaces.
 
 ## The Vision
 
@@ -12,7 +13,7 @@ Imagine a miniature autonomous drone that observes the environment around a blin
 
 The drone becomes an external artificial eye.
 
-Unlike conventional assistive technologies that primarily provide navigational guidance, ExoVision explores the possibility of enabling actual visual perception.
+Unlike conventional assistive technologies that primarily provide navigational guidance, Afferis explores the possibility of enabling actual visual perception.
 
 ## How It Could Work
 
@@ -36,7 +37,7 @@ The architecture is modular and independent of any particular drone, camera or n
 
 Many of the technologies required to explore artificial vision already exist independently.
 
-ExoVision seeks to build upon existing scientific research, open-source software and hardware technologies, combining them into a unified experimental system.
+Afferis seeks to build upon existing scientific research, open-source software and hardware technologies, combining them into a unified experimental system.
 
 We believe innovation does not always require inventing something entirely new. Sometimes, it requires connecting existing discoveries in ways that have not yet been explored.
 
@@ -65,7 +66,7 @@ We believe innovation does not always require inventing something entirely new. 
 
 ## Contributing
 
-ExoVision welcomes collaboration from engineers, researchers, neuroscientists, accessibility specialists and individuals with lived experience of blindness.
+Afferis welcomes collaboration from engineers, researchers, neuroscientists, accessibility specialists and individuals with lived experience of blindness.
 
 Contributions may include research, software, hardware designs, simulations, experimental findings and technical documentation.
 
@@ -73,7 +74,7 @@ Contributions may include research, software, hardware designs, simulations, exp
 
 Early-stage independent research.
 
-ExoVision is not a medical device and has not demonstrated restored human vision. Neural-interface research will require qualified scientific and clinical partners. Initial experiments will focus on computational simulation and non-invasive hardware.
+Afferis is not a medical device and has not demonstrated restored human vision. Neural-interface research will require qualified scientific and clinical partners. Initial experiments will focus on computational simulation and non-invasive hardware.
 
 ## License
 
@@ -81,4 +82,4 @@ To be determined.
 
 ---
 
-**ExoVision — Vision beyond the biological eye.**
+**Afferis — Vision beyond the biological eye.**
