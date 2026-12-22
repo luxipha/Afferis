@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+build/
+dist/
+*.egg-info/
+
+# Local editor and system files
+.DS_Store
+.vscode/
+.idea/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local datasets, checkpoints, experiment output and recordings
+data/local/
+datasets/local/
+outputs/
+runs/
+checkpoints/
+*.pt
+*.pth
+*.mp4
+*.avi
