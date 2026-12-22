@@ -1,4 +1,4 @@
-# AfFeris
+# Af'feris
 
 
 ### Vision beyond the biological eye.
